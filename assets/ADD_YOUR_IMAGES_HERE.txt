@@ -1,0 +1,1 @@
+Put your portrait and project still images in this folder. See README.txt for exact suggested filenames.
